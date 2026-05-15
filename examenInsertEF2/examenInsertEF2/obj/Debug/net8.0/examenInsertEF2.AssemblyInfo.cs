@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("examenInsertEF2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c916ab137b7eb7b8c56889d628940ab5ea1111f2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65f232e201d82899517a42b851a8d9d501ad7eb1")]
 [assembly: System.Reflection.AssemblyProductAttribute("examenInsertEF2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("examenInsertEF2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
